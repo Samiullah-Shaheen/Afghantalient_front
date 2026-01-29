@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./assets/css/Dashboardstyle.css" />
+    <link rel="stylesheet" href="./assets/css/style.css" />
+
+    <!--===============font-awesome ===============-->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!--=============== REMIXICONS ===============-->
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@3.2.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <title>Dashboard</title>
+  </head>
+  <body>
+    <!--=============== HEADER ===============-->
+    <header class="header">
+      <nav class="nav container">
+        <div class="nav__data">
+          <a href="index.html" class="nav__logo">
+            <i class="ri-open-arm-fill logo-icon"></i> AfghanTalent
+          </a>
+
+          <div class="nav__toggle" id="nav-toggle">
+            <i class="ri-menu-line nav__burger"></i>
+            <i class="ri-close-line nav__close"></i>
+          </div>
+        </div>
+
+        <!--=============== NAV MENU ===============-->
+        <div class="nav__menu" id="nav-menu">
+          <ul class="nav__list">
+            <li><a href="index.html" class="nav__link">Home</a></li>
+
+            <li><a href="find-job.html" class="nav__link">Find job</a></li>
+
+            <!--=============== DROPDOWN 1 ===============-->
+            <li class="dropdown__item">
+              <div class="nav__link">
+                Analytics <i class="ri-arrow-down-s-line dropdown__arrow"></i>
+              </div>
+
+              <ul class="dropdown__menu">
+                <li>
+                  <a href="#" class="dropdown__link">
+                    <i class="ri-community-line"></i> Companies
+                  </a>
+                </li>
+
+                <li>
+                  <a href="post-job.html" class="dropdown__link">
+                    <i class="ri-megaphone-fill"></i> Post aJob
+                  </a>
+                </li>
+
+                <!--=============== DROPDOWN SUBMENU ===============-->
+                <li class="dropdown__subitem">
+                  <div class="dropdown__link">
+                    <a href="#"><i class="ri-search-line"></i></a>
+                    <input class="btn" type="search" placeholder="Search" />
+                    <i class="ri-add-line dropdown__add"></i>
+                  </div>
+
+                  <ul class="dropdown__submenu">
+                    <li>
+                      <a href="#" class="dropdown__sublink">
+                        <i class="ri-file-list-line"></i> Documents
+                      </a>
+                    </li>
+
+                    <li>
+                      <a href="#" class="dropdown__sublink">
+                        <i class="ri-cash-line"></i> Payments
+                      </a>
+                    </li>
+
+                    <li>
+                      <a href="#" class="dropdown__sublink">
+                        <i class="ri-refund-2-line"></i> Refunds
+                      </a>
+                    </li>
+                  </ul>
+                </li>
+              </ul>
+            </li>
+
+            <li><a href="CV.html" class="nav__link">Create CV</a></li>
+
+            <!--=============== DROPDOWN 2 ===============-->
+            <li class="dropdown__item">
+              <div class="nav__link">
+                Users <i class="ri-arrow-down-s-line dropdown__arrow"></i>
+              </div>
+
+              <ul class="dropdown__menu">
+                <li>
+                  <a href="#" class="dropdown__link">
+                    <i class="ri-user-line"></i> Profiles
+                  </a>
+                </li>
+
+                <li>
+                  <a href="#" class="dropdown__link">
+                    <i class="ri-lock-line"></i> Accounts
+                  </a>
+                </li>
+
+                <li>
+                  <a href="#" class="dropdown__link">
+                    <i class="ri-message-3-line"></i> Messages
+                  </a>
+                </li>
+              </ul>
+            </li>
+            <!-- 
+                  <li><a href="#" class="nav__link">Companies Rate</a></li> -->
+
+            <!--=============== DROPDOWN 3 ===============-->
+            <li class="dropdown__item">
+              <div class="nav__link">
+                Lang <i class="ri-arrow-down-s-line dropdown__arrow"></i>
+              </div>
+
+              <ul class="dropdown__menu">
+                <li>
+                  <a href="#" class="dropdown__link">
+                    <i class="ri-global-line"></i> English
+                  </a>
+                </li>
+
+                <li>
+                  <a href="#" class="dropdown__link">
+                    <i class="ri-exchange-funds-line"></i> Pashto
+                  </a>
+                </li>
+
+                <li>
+                  <a href="#" class="dropdown__link">
+                    <i class="ri-exchange-funds-line"></i>Dari
+                  </a>
+                </li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <section id="Dboard-container">
+      <!-- personal info -->
+      <div id="account-info">
+        <div class="personal-info">
+          <div class="img_cv"></div>
+          <h2>Nasratullah</h2>
+          <a href="#" class="a-link"
+            ><i class="ri-download-cloud-2-line"></i>Download CV</a
+          >
+        </div>
+        <div class="cv-btn">
+          <input type="range" name="" id="range" />
+          <a href="CV.html" class="a-link cv-link">Complete CV</a>
+
+          <label for="PDF-file" class="Upload-pdf"
+            ><i class="ri-upload-cloud-2-line"></i>Upload Personal PDF</label
+          >
+          <input type="file" name="" id="PDF-file" />
+        </div>
+      </div>
+
+      <div id="job-info">
+        <div class="find-job">
+          <div class="small-section">
+            <a class="job-search search-for" href="#">Continue searching for</a>
+            <a class="job-search apply-for" href="#">Applied jobs</a>
+          </div>
+
+          <div class="job-wrapper">
+            <h2>What kind of job you are looking for?</h2>
+            <div id="job-search-info">
+              <label for="">Job Title</label>
+              <input
+                type="search"
+                name=""
+                id=""
+                placeholder="ex:sales expert, resceptionist ..."
+              />
+              <label for="">Location</label>
+              <select class="provinceDropdown">
+                <option value="">Select Province</option>
+                <option value="Badakhshan">Badakhshan</option>
+                <option value="Badghis">Badghis</option>
+                <option value="Baghlan">Baghlan</option>
+                <option value="Balkh">Balkh</option>
+                <option value="Bamyan">Bamyan</option>
+                <option value="Daykundi">Daykundi</option>
+                <option value="Farah">Farah</option>
+                <option value="Faryab">Faryab</option>
+                <option value="Ghazni">Ghazni</option>
+                <option value="Ghor">Ghor</option>
+                <option value="Helmand">Helmand</option>
+                <option value="Herat">Herat</option>
+                <option value="Jowzjan">Jowzjan</option>
+                <option value="Kabul">Kabul</option>
+                <option value="Kandahar">Kandahar</option>
+                <option value="Kapisa">Kapisa</option>
+                <option value="Khost">Khost</option>
+                <option value="Kunar">Kunar</option>
+                <option value="Kunduz">Kunduz</option>
+                <option value="Laghman">Laghman</option>
+                <option value="Logar">Logar</option>
+                <option value="Nangarhar">Nangarhar</option>
+                <option value="Nimruz">Nimruz</option>
+                <option value="Nuristan">Nuristan</option>
+                <option value="Paktika">Paktika</option>
+                <option value="Paktia">Paktia</option>
+                <option value="Panjshir">Panjshir</option>
+                <option value="Parwan">Parwan</option>
+                <option value="Samangan">Samangan</option>
+                <option value="Sar-e Pol">Sar-e Pol</option>
+                <option value="Takhar">Takhar</option>
+                <option value="Uruzgan">Uruzgan</option>
+                <option value="Wardak">Wardak</option>
+                <option value="Zabul">Zabul</option>
+              </select>
+            </div>
+
+            <a href="find-job.html" class="a">Find Job</a>
+          </div>
+
+          <!-- applied for -->
+          <div class="applied">
+            <div class="job-info-card">
+              <div class="card-wrapper">
+                <div class="company-job-info">
+                  <div class="company-card-img">
+                    <img
+                      src="./assets/images/company logo/images (1).png"
+                      alt=""
+                    />
+                  </div>
+
+                  <div class="company-card-details">
+                    <h2>Project Maneger</h2>
+                    <p>Khan steale mill</p>
+                    <span>Lacation</span>
+                  </div>
+                </div>
+                <div class="card-status">
+                  <p>2 Month ago</p>
+                  <a href="#"><i class="ri-share-box-fill"></i>Show Status</a>
+                </div>
+              </div>
+              <div class="card-wrapper">
+                <div class="company-job-info">
+                  <div class="company-card-img">
+                    <img
+                      src="./assets/images/company logo/images (3).jpg"
+                      alt=""
+                    />
+                  </div>
+
+                  <div class="company-card-details">
+                    <h2>project Maneger</h2>
+                    <p>Khan steale mill</p>
+                    <span>Lacation</span>
+                  </div>
+                </div>
+                <div class="card-status">
+                  <p>2 Month ago</p>
+                  <a href="#"><i class="ri-share-box-fill"></i>Show Status</a>
+                </div>
+              </div>
+            </div>
+            <div class="job-info-card">
+              <div class="card-wrapper">
+                <div class="company-job-info">
+                  <div class="company-card-img">
+                    <img
+                      src="./assets/images/company logo/images (1).png"
+                      alt=""
+                    />
+                  </div>
+
+                  <div class="company-card-details">
+                    <h2>Project Maneger</h2>
+                    <p>Khan steale mill</p>
+                    <span>Lacation</span>
+                  </div>
+                </div>
+                <div class="card-status">
+                  <p>2 Month ago</p>
+                  <a href="#"><i class="ri-share-box-fill"></i>Show Status</a>
+                </div>
+              </div>
+              <div class="card-wrapper">
+                <div class="company-job-info">
+                  <div class="company-card-img">
+                    <img
+                      src="./assets/images/company logo/images (3).jpg"
+                      alt=""
+                    />
+                  </div>
+
+                  <div class="company-card-details">
+                    <h2>project Maneger</h2>
+                    <p>Khan steale mill</p>
+                    <span>Lacation</span>
+                  </div>
+                </div>
+                <div class="card-status">
+                  <p>2 Month ago</p>
+                  <a href="#"><i class="ri-share-box-fill"></i>Show Status</a>
+                </div>
+              </div>
+            </div>
+
+            <!--  show More  -->
+            <div class="show-more">
+              <div class="job-info-card">
+                <div class="card-wrapper">
+                  <div class="company-job-info">
+                    <div class="company-card-img">
+                      <img
+                        src="./assets/images/company logo/images (1).png"
+                        alt=""
+                      />
+                    </div>
+
+                    <div class="company-card-details">
+                      <h2>Project Maneger</h2>
+                      <p>Khan steale mill</p>
+                      <span>Lacation</span>
+                    </div>
+                  </div>
+                  <div class="card-status">
+                    <p>2 Month ago</p>
+                    <a href="#"><i class="ri-share-box-fill"></i>Show Status</a>
+                  </div>
+                </div>
+                <div class="card-wrapper">
+                  <div class="company-job-info">
+                    <div class="company-card-img">
+                      <img
+                        src="./assets/images/company logo/images (3).jpg"
+                        alt=""
+                      />
+                    </div>
+
+                    <div class="company-card-details">
+                      <h2>project Maneger</h2>
+                      <p>Khan steale mill</p>
+                      <span>Lacation</span>
+                    </div>
+                  </div>
+                  <div class="card-status">
+                    <p>2 Month ago</p>
+                    <a href="#"><i class="ri-share-box-fill"></i>Show Status</a>
+                  </div>
+                </div>
+              </div>
+              <div class="job-info-card">
+                <div class="card-wrapper">
+                  <div class="company-job-info">
+                    <div class="company-card-img">
+                      <img
+                        src="./assets/images/company logo/images (1).png"
+                        alt=""
+                      />
+                    </div>
+
+                    <div class="company-card-details">
+                      <h2>Project Maneger</h2>
+                      <p>Khan steale mill</p>
+                      <span>Lacation</span>
+                    </div>
+                  </div>
+                  <div class="card-status">
+                    <p>2 Month ago</p>
+                    <a href="#"><i class="ri-share-box-fill"></i>Show Status</a>
+                  </div>
+                </div>
+                <div class="card-wrapper">
+                  <div class="company-job-info">
+                    <div class="company-card-img">
+                      <img
+                        src="./assets/images/company logo/images (3).jpg"
+                        alt=""
+                      />
+                    </div>
+
+                    <div class="company-card-details">
+                      <h2>project Maneger</h2>
+                      <p>Khan steale mill</p>
+                      <span>Lacation</span>
+                    </div>
+                  </div>
+                  <div class="card-status">
+                    <p>2 Month ago</p>
+                    <a href="#"><i class="ri-share-box-fill"></i>Show Status</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <button class="show-job-btn">See All Jobs Status</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- side-bar -->
+      <div class="job-sidbar">
+        <i class="ri-megaphone-line"></i>
+        <h2>Do you want to recive more related recommended jobs?</h2>
+        <div id="alert_job">
+          <label for="">Job Title</label>
+          <input
+            type="search"
+            name=""
+            id=""
+            placeholder="ex:sales expert, resceptionist ..."
+          />
+          <label for="">Location</label>
+          <select>
+            <option value="">Select Province</option>
+            <option value="Badakhshan">Badakhshan</option>
+            <option value="Badghis">Badghis</option>
+            <option value="Baghlan">Baghlan</option>
+            <option value="Balkh">Balkh</option>
+            <option value="Bamyan">Bamyan</option>
+            <option value="Daykundi">Daykundi</option>
+            <option value="Farah">Farah</option>
+            <option value="Faryab">Faryab</option>
+            <option value="Ghazni">Ghazni</option>
+            <option value="Ghor">Ghor</option>
+            <option value="Helmand">Helmand</option>
+            <option value="Herat">Herat</option>
+            <option value="Jowzjan">Jowzjan</option>
+            <option value="Kabul">Kabul</option>
+            <option value="Kandahar">Kandahar</option>
+            <option value="Kapisa">Kapisa</option>
+            <option value="Khost">Khost</option>
+            <option value="Kunar">Kunar</option>
+            <option value="Kunduz">Kunduz</option>
+            <option value="Laghman">Laghman</option>
+            <option value="Logar">Logar</option>
+            <option value="Nangarhar">Nangarhar</option>
+            <option value="Nimruz">Nimruz</option>
+            <option value="Nuristan">Nuristan</option>
+            <option value="Paktika">Paktika</option>
+            <option value="Paktia">Paktia</option>
+            <option value="Panjshir">Panjshir</option>
+            <option value="Parwan">Parwan</option>
+            <option value="Samangan">Samangan</option>
+            <option value="Sar-e Pol">Sar-e Pol</option>
+            <option value="Takhar">Takhar</option>
+            <option value="Uruzgan">Uruzgan</option>
+            <option value="Wardak">Wardak</option>
+            <option value="Zabul">Zabul</option>
+          </select>
+        </div>
+        <a href="find-job.html">Find Jobs</a>
+      </div>
+    </section>
+    <!--=================== FOOTER =====================-->
+    <footer class="footer-sec">
+      <div class="main">
+        <div class="logo row">
+          <div class="footer-header">
+            <i class="ri-open-arm-fill logo-icon"></i> AfghanTalent
+          </div>
+          <div class="logo-des">
+            <p>Jobs and employment for Afghans</p>
+          </div>
+          <div class="footer-header">
+            <h3>Condidate</h3>
+          </div>
+          <div class="link-des">
+            <a href="find-job.html" class="footer-links">Find Job</a>
+            <a href="#" class="footer-links">list job</a>
+          </div>
+        </div>
+
+        <div class="link row">
+          <div class="footer-header">
+            <h3>Condidate</h3>
+          </div>
+
+          <div class="link-des">
+            <a href="post-job.html" class="footer-links">Post Job</a>
+            <a href="CreateCV.html" class="footer-links">Create CV</a>
+            <a href="Companeis_Rate.html" class="footer-links"
+              >Companies Rate</a
+            >
+          </div>
+        </div>
+
+        <div class="link row">
+          <div class="footer-header">
+            <h3>AfghanTalent</h3>
+          </div>
+
+          <div class="link-des">
+            <a href="index.html" class="footer-links">Home</a>
+            <a href="About.html" class="footer-links">About</a>
+            <a href="Contact Us.html" class="footer-links">Contact Us</a>
+            <a href="FAQ.html" class="footer-links">FAQ</a>
+            <a href="blog.html" class="footer-links">blog</a>
+          </div>
+        </div>
+
+        <div class="newsletter row">
+          <div class="footer-header">
+            <h3>Newsletter</h3>
+          </div>
+          <div class="newsletter-des">
+            <div class="subscribe">
+              <i class="sub-icon ri-mail-check-fill"></i>
+              <input type="mail" placeholder="Enter Email ID" required />
+              <i class="sub-icon ri-arrow-right-line"></i>
+            </div>
+            <div class="icons">
+              <a href="#"><i class="social-icon ri-facebook-fill"></i></a>
+              <a href="#"><i class="social-icon ri-instagram-line"></i></a>
+              <a href="#"><i class="social-icon ri-linkedin-fill"></i></a>
+              <a href="#"><i class="social-icon ri-github-line"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="copyright">
+        <hr />
+
+        <p>© Copyright 2024 AfghanTalent</p>
+      </div>
+    </footer>
+
+    <!--=============== MAIN JS ===============-->
+    <script src="./assets/js/main.js"></script>
+    <script defer src="/assets/js/module/Dashboard.js"></script>
+  </body>
+</html>

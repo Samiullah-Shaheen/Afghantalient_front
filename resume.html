@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0"
+    />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>Responsive CV</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css"
+      integrity="sha512-5A8nwdMOWrSz20fDsjczgUidUBR8liPYU+WymTZP1lmY9G6Oc7HlZv156XqnsgNUzTyMefFTcsFH/tnJE/+xBg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!--=============== REMIXICONS ===============-->
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@3.2.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+
+    <!--=============== CSS ===============-->
+
+    <link rel="stylesheet" type="text/css" href="./assets/css/resume.css" />
+    <!-- <link rel="stylesheet" type="text/css" href="css/data.css" /> -->
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+
+  <body>
+    <!--=============== HEADER ===============-->
+    <header class="header">
+      <nav class="nav container">
+        <div class="nav__data">
+          <a href="index.html" class="nav__logo">
+            <i class="ri-open-arm-fill logo-icon"></i> AfghanTalent
+          </a>
+
+          <div class="nav__toggle" id="nav-toggle">
+            <i class="ri-menu-line nav__burger"></i>
+            <i class="ri-close-line nav__close"></i>
+          </div>
+        </div>
+
+        <!--=============== NAV MENU ===============-->
+        <div class="nav__menu" id="nav-menu">
+          <ul class="nav__list">
+            <li><a href="index.html" class="nav__link">Home</a></li>
+
+            <li><a href="find-job.html" class="nav__link">Find job</a></li>
+
+            <!--=============== DROPDOWN 1 ===============-->
+            <li class="dropdown__item">
+              <div class="nav__link">
+                Analytics <i class="ri-arrow-down-s-line dropdown__arrow"></i>
+              </div>
+
+              <ul class="dropdown__menu">
+                <li>
+                  <a href="Top_company.html" class="dropdown__link">
+                    <i class="ri-community-line"></i> Companies
+                  </a>
+                </li>
+
+                <li>
+                  <a href="post-job.html" class="dropdown__link">
+                    <i class="ri-megaphone-fill"></i> Post aJob
+                  </a>
+                </li>
+
+                <!--=============== DROPDOWN SUBMENU ===============-->
+                <li class="dropdown__subitem">
+                  <div class="dropdown__link">
+                    <a href="#"><i class="ri-search-line"></i></a>
+                    <input class="btn" type="search" placeholder="Search" />
+                    <i class="ri-add-line dropdown__add"></i>
+                  </div>
+
+                  <ul class="dropdown__submenu">
+                    <li>
+                      <a href="#" class="dropdown__sublink">
+                        <i class="ri-file-list-line"></i> Documents
+                      </a>
+                    </li>
+
+                    <li>
+                      <a href="#" class="dropdown__sublink">
+                        <i class="ri-cash-line"></i> Payments
+                      </a>
+                    </li>
+
+                    <li>
+                      <a href="#" class="dropdown__sublink">
+                        <i class="ri-refund-2-line"></i> Refunds
+                      </a>
+                    </li>
+                  </ul>
+                </li>
+              </ul>
+            </li>
+
+            <li><a href="CreateCV.html" class="nav__link">Create CV</a></li>
+
+            <!--=============== DROPDOWN 2 ===============-->
+            <li class="dropdown__item">
+              <div class="nav__link">
+                Users <i class="ri-arrow-down-s-line dropdown__arrow"></i>
+              </div>
+
+              <ul class="dropdown__menu">
+                <li>
+                  <a href="login.html" class="dropdown__link">
+                    <i class="ri-user-line"></i> Profiles
+                  </a>
+                </li>
+
+                <li>
+                  <a href="login.html" class="dropdown__link">
+                    <i class="ri-lock-line"></i> Accounts
+                  </a>
+                </li>
+
+                <li>
+                  <a href="#" class="dropdown__link">
+                    <i class="ri-message-3-line"></i> Messages
+                  </a>
+                </li>
+              </ul>
+            </li>
+            <!-- 
+            <li><a href="#" class="nav__link">Companies Rate</a></li> -->
+
+            <!--=============== DROPDOWN 3 ===============-->
+            <li class="dropdown__item">
+              <div class="nav__link">
+                Lang <i class="ri-arrow-down-s-line dropdown__arrow"></i>
+              </div>
+
+              <ul class="dropdown__menu">
+                <li>
+                  <a href="#" class="dropdown__link">
+                    <i class="ri-global-line"></i> English
+                  </a>
+                </li>
+
+                <li>
+                  <a href="#" class="dropdown__link">
+                    <i class="ri-exchange-funds-line"></i> Pashto
+                  </a>
+                </li>
+
+                <li>
+                  <a href="#" class="dropdown__link">
+                    <i class="ri-exchange-funds-line"></i>Dari
+                  </a>
+                </li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+    <!--=============== your cv ===============-->
+
+    <div id="General-container">
+      <div class="resume__container">
+        <div class="left_Side">
+          <div class="profileText">
+            <div class="imgBx">
+              <img class="photo" src="./assets/images/greeting.jpg" />
+            </div>
+            <br />
+            <h2>Fazal Qadirzay <br /><span>Web Developer</span></h2>
+          </div>
+
+          <div class="contactInfo">
+            <h3 class="title">Contact Info</h3>
+            <ul>
+              <li>
+                <span class="icon"
+                  ><i class="fa fa-phone" aria-hidden="true"></i
+                ></span>
+                <span class="text">+93 728 325 409</span>
+              </li>
+              <li>
+                <span class="icon"
+                  ><i class="fa fa-envelope-o" aria-hidden="true"></i
+                ></span>
+                <span class="text">fazal@example.com</span>
+              </li>
+              <li>
+                <span class="icon"
+                  ><i class="fa fa-globe" aria-hidden="true"></i
+                ></span>
+                <span class="text">www.mywebsite.com</span>
+              </li>
+              <li>
+                <span class="icon"
+                  ><i class="fa fa-linkedin" aria-hidden="true"></i
+                ></span>
+                <span class="text">www.linkedin/me</span>
+              </li>
+              <li>
+                <span class="icon"
+                  ><i class="fa fa-map-marker" aria-hidden="true"></i
+                ></span>
+                <span class="text">Kabul, Afghanistan</span>
+              </li>
+            </ul>
+          </div>
+          <div class="contactInfo education">
+            <h3 class="title">Education</h3>
+            <ul>
+              <li>
+                <h5>2010 - 2013</h5>
+                <h4>Bachelor Degree in Computer Science</h4>
+                <h4>Kandahar University</h4>
+              </li>
+              <li>
+                <h5>2007 - 2013</h5>
+                <h4>Bachelor Degree Computer Science</h4>
+                <h4>Kardan University</h4>
+              </li>
+              <li>
+                <h5>1997 - 2007</h5>
+                <h4>12-month English Program</h4>
+                <h4>Samimi english academy</h4>
+              </li>
+            </ul>
+          </div>
+          <div class="contactInfo language">
+            <h3 class="title">Languages</h3>
+            <ul>
+              <li>
+                <span class="text">English</span>
+                <span class="percent">
+                  <div class="englishw50"></div>
+                </span>
+              </li>
+            </ul>
+            <ul>
+              <li>
+                <span class="text">Russian</span>
+                <span class="percent">
+                  <div class="russianw90"></div>
+                </span>
+              </li>
+            </ul>
+            <ul>
+              <li>
+                <span class="text">French</span>
+                <span class="percent">
+                  <div class="frenchw30"></div>
+                </span>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="right_Side">
+          <div class="about">
+            <h2 class="title2">Profile</h2>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
+              enim ad minim veniam, quis nostrud exercitation ullamco laboris
+              nisi ut aliquip ex ea commodo consequat. <br />
+              <br />Duis aute irure dolor in reprehenderit in voluptate velit
+              esse cillum dolore eu fugiat nulla pariatur. Excepteur sint
+              occaecat cupidatat non proident, sunt in culpa qui officia
+              deserunt mollit anim id est laborum.
+            </p>
+          </div>
+          <div class="about">
+            <h2 class="title2">Experience</h2>
+            <div class="box">
+              <div class="year_company">
+                <h5>2020 - Present</h5>
+                <h5>Company Name</h5>
+              </div>
+              <div class="text">
+                <h4>Senior UX Developer</h4>
+                <p>
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
+                  do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                </p>
+              </div>
+            </div>
+
+            <div class="box">
+              <div class="year_company">
+                <h5>2018 - 2020</h5>
+                <h5>Company Name</h5>
+              </div>
+              <div class="text">
+                <h4>UX Developer</h4>
+                <p>
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
+                  do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                </p>
+              </div>
+            </div>
+
+            <div class="box">
+              <div class="year_company">
+                <h5>2016 - 2018</h5>
+                <h5>Company Name</h5>
+              </div>
+              <div class="text">
+                <h4>Junior UX Developer</h4>
+                <p>
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
+                  do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="about skills">
+            <h2 class="title2">Professionals skills</h2>
+            <div class="box">
+              <h4>HTML</h4>
+              <div class="percent">
+                <div class="htmlws30"></div>
+              </div>
+            </div>
+            <div class="box">
+              <h4>CSS</h4>
+              <div class="percent">
+                <div class="cssws45"></div>
+              </div>
+            </div>
+            <div class="box">
+              <h4>JavaScript</h4>
+              <div class="percent">
+                <div class="jsws70"></div>
+              </div>
+            </div>
+            <div class="box">
+              <h4>Photoshop</h4>
+              <div class="percent">
+                <div class="phws40"></div>
+              </div>
+            </div>
+            <div class="box">
+              <h4>Illustrator</h4>
+              <div class="percent">
+                <div class="ilws60"></div>
+              </div>
+            </div>
+            <div class="box">
+              <h4>Adobe XD</h4>
+              <div class="percent">
+                <div class="adw70"></div>
+              </div>
+            </div>
+          </div>
+          <div class="about interest">
+            <h2 class="title2">Interests</h2>
+            <ul>
+              <li><i class="fa fa-book" aria-hidden="true"></i> Reading</li>
+              <li><i class="fa fa-gamepad" aria-hidden="true"></i> Gaming</li>
+              <li><i class="fa fa-cutlery" aria-hidden="true"></i> Cooking</li>
+              <li><i class="fa fa-code" aria-hidden="true"></i> Codding</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!--=============== FOOTER ===============-->
+      <footer class="footer-sec">
+        <div class="main">
+          <div class="logo row">
+            <div class="footer-header">
+              <i class="ri-open-arm-fill logo-icon"></i> AfghanTalent
+            </div>
+            <div class="logo-des">
+              <p>Jobs and employment for Afghans</p>
+            </div>
+            <div class="footer-header">
+              <h3>Condidate</h3>
+            </div>
+            <div class="link-des">
+              <a href="find-job.html" class="footer-links">Find Job</a>
+              <a href="#" class="footer-links">list jobs</a>
+            </div>
+          </div>
+
+          <div class="link row">
+            <div class="footer-header">
+              <h3>Condidate</h3>
+            </div>
+
+            <div class="link-des">
+              <a href="post-job.html" class="footer-links">Post Job</a>
+              <a href="CreateCV.html" class="footer-links">Create CV</a>
+              <a href="Companeis_Rate.html" class="footer-links"
+                >Companies Rate</a
+              >
+            </div>
+          </div>
+
+          <div class="link row">
+            <div class="footer-header">
+              <h3>AfghanTalent</h3>
+            </div>
+
+            <div class="link-des">
+              <a href="index.html" class="footer-links">Home</a>
+              <a href="About.html" class="footer-links">About</a>
+              <a href="Contact Us.html" class="footer-links">Contact Us</a>
+              <a href="FAQ.html" class="footer-links">FAQ</a>
+              <a href="blog.html" class="footer-links">blog</a>
+            </div>
+          </div>
+
+          <div class="newsletter row">
+            <div class="footer-header">
+              <h3>Newsletter</h3>
+            </div>
+            <div class="newsletter-des">
+              <div class="subscribe">
+                <i class="sub-icon ri-mail-check-fill"></i>
+                <input type="mail" placeholder="Enter Email ID" required />
+                <i class="sub-icon ri-arrow-right-line"></i>
+              </div>
+              <div class="icons">
+                <a href="#"><i class="social-icon ri-facebook-fill"></i></a>
+                <a href="#"><i class="social-icon ri-instagram-line"></i></a>
+                <a href="#"><i class="social-icon ri-linkedin-fill"></i></a>
+                <a href="#"><i class="social-icon ri-github-line"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="copyright">
+          <hr />
+
+          <p>© Copyright 2024 AfghanTalent</p>
+        </div>
+      </footer>
+    </div>
+
+    <!--=============== MAIN JS ===============-->
+
+    <script defer type="module" src="./assets/js/main.js"></script>
+
+    <!-- <script defer src="./assets/js/main.js"></script> -->
+  </body>
+</html>
